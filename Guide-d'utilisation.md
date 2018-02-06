@@ -50,8 +50,8 @@ Sur cette page, vous pouvez paramétrer Serge, ainsi que les mots-clefs et sourc
 1. Votre email : Vous pouvez changer votre adresse email en y renseignant la nouvelle adresse et en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_validation.png).
 2. Compte premium : Les informations sur votre compte premium.
 3. Page de résultats : Vous pouvez choisir l'arrière plan de la page de résultats.
-4. Vie privée : Afin de vous informer si vous avez déjà lu un article, nous enregistrons les liens sur lesquels vous avez cliqué, vous pouvez désactiver cette fonction ici même. Vous pouvez supprimer les articles de votre page de résultats. Par contre, il se peut que Serge vous propose à nouveau des articles que vous avez déjà lu.
-5. Packs de veille utilisés : La liste des vos packs de veille. Pour supprimer un pack de veille, sélectionnez le et cliquez sur l’icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png). (nous reviendrons sur les packs de veille plus tard dans ce guide)
+4. Vie privée : Afin de vous informer si vous avez déjà lu un article, nous enregistrons les liens sur lesquels vous avez cliqué, vous pouvez désactiver cette fonction ici même. Vous pouvez supprimer les articles de votre page de résultats. Par contre, il se peut que Serge vous propose à nouveau des articles que vous avez déjà lus.
+5. Packs de veille utilisés : La liste des vos packs de veille. Pour supprimer un pack de veille, sélectionnez-le et cliquez sur l’icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png). (nous reviendrons sur les packs de veille plus tard dans ce guide)
 
 ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Options_Generales_2_Num.png)
 1. Conditions d'envoi : Vous pouvez, ici, paramétrer les envois d'email pour votre veille.
@@ -65,15 +65,16 @@ Cette partie présente le paramétrage des sources et mots-clefs que Serge utili
 ### Actu
 
 ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Actu_Num.png)
-1. Ajouter ma propre source : Vous pouvez ajouter n'importe quel URL de flux RSS ou de site internet. Dans le cas d'un site internet, Serge va rechercher les flux RSS présents sur la page et les ajouter à votre liste de sources.
+1. Ajouter ma propre source : Vous pouvez ajouter n'importe quelle URL de flux RSS ou de site internet. Dans le cas d'un site internet, Serge va rechercher les flux RSS présents sur la page et les ajouter à votre liste de sources.
 2. Ajouter un mot-clef : Vous pouvez appliquer des mots-clefs à une source afin de restreindre les recherches. Une source sans mot-clef ne produira aucun résultat.
 3. Ajout ou création de packs de veille. (nous y reviendrons plus tard dans le guide)
-4. La liste de vos sources et mots-clefs : Chaque source (en orange) est classé par ordre alphabétique (Le titre de la source correspond au titre du flux RSS). Sous chaque source, vous retrouvez vos mots-clefs, eux aussi classés par ordre alphabétique. Vous pouvez désactiver une source ou un mot-clef en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Disable.png) et vous pouvez aussi supprimer une source ou un mot-clef en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png).
+4. La liste de vos sources et mots-clefs : Chaque source (en orange) est classée par ordre alphabétique (Le titre de la source correspond au titre du flux RSS). Sous chaque source, vous retrouvez vos mots-clefs, eux aussi classés par ordre alphabétique. Vous pouvez désactiver une source ou un mot-clef en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Disable.png) et vous pouvez aussi supprimer une source ou un mot-clef en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png).
 
 > Notes :
 > * Vous pouvez utiliser la balise ":all" pour obtenir tous les articles d'une source. En effet, si vous ne spécifiez aucun mot-clef, Serge ignorera la source.
-> * Avec la balise “:alert” suivi d'un espace et d'un mot-clef, vous serez prévenus dès que Serge trouvera un résultat. Si vous activez l’option qui permet de recevoir les alertes par SMS, Serge vous préviendra directement sur votre téléphone qu’un article correspondant à votre requête à été trouvé et vous permettra d'y accéder via un lien inséré dans le SMS. (uniquement disponible pour les clients premium)
+> * Avec la balise “:alert” suivi d'un espace et d'un mot-clef, vous serez prévenus dès que Serge trouvera un résultat. Si vous activez l’option qui permet de recevoir les alertes par SMS, Serge vous préviendra directement sur votre téléphone qu’un article correspondant à votre requête a été trouvé et vous permettra d'y accéder via un lien inséré dans le SMS. (uniquement disponible pour les clients premium)
 > * Pour éviter des confusions, vous pouvez utiliser le symbole "+" afin de chercher 2 mots-clefs pour un article.
+> 
 > Exemple : Vous souhaitez avoir des informations sur la planète Mars. Mettre uniquement le mot-clef "Mars" peut porter confusion avec le mois de l'année et Serge vous proposera des articles inadaptés. En ajoutant 2 mots-clefs liés avec le symbole "+" comme ceci : "Mars+Planète", Serge cherchera dans un même article ces 2 mots et limitera considérablement l'envoi d'articles non désirés.
 
 ### Scientifique
@@ -82,10 +83,10 @@ Pour la gestion de la veille scientifique, vous n'avez pas besoin d'ajouter de s
 Créez une requête et Serge transmettra votre requête aux différents éditeurs et bibliothèques.
 
 ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Science_Num.png)
-1. Création de votre requête : Recherchez un mot-clef dans un champ précis d'un article scientifique ou dans tout l'article. Recherchez un autre mot-clef et liez vos recherches avec les opérateurs logiques AND, OR et NOT. Organisez votre requête en ajoutant des parenthèses. Pour ajouter une nouvelle ligne et étendre votre requête (et ainsi augmenter le nombre de champ disponible), cliquez sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_retour_chariot.png).
+1. Création de votre requête : Recherchez un mot-clef dans un champ précis d'un article scientifique ou dans tout l'article. Recherchez un autre mot-clef et liez vos recherches avec les opérateurs logiques AND, OR et NOT. Organisez votre requête en ajoutant des parenthèses. Pour ajouter une nouvelle ligne et étendre votre requête (et ainsi, augmenter le nombre de champs disponibles), cliquez sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_retour_chariot.png).
 2. Liste de vos requêtes : Activez ou désactivez votre requête en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Disable.png). Supprimez votre requête en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png). Pour éditer une requête, cliquez sur la requête que vous souhaitez éditer et cette dernière apparaîtra dans les formulaires de création d'une requête.
 
-Vous trouverez la liste des base de données d'articles scientifiques utilisées par Serge, sur cette page. [Lien à ajouter]
+Vous trouverez la liste des bases de données d'articles scientifiques utilisées par Serge, sur cette page. [Lien à ajouter]
 
 ### Brevet
 
@@ -122,7 +123,7 @@ C'est une très bonne idée de commencer à utiliser Serge en ajoutant un pack d
 Une fois que vous avez rempli les différents formulaires (ou édité le pack déjà existant) vous pouvez cliquer sur "Créer le pack de veille" (ou "Sauvegarder le pack de veille").
 Maintenant que vous avez créé le pack de veille, les sections "Gestion des actualités", "Gestion de la veille scientifique" et "Gestion de la veille de brevet" apparaissent et vous pouvez ajouter des sources, mots-clefs et des requêtes comme précédemment.
 > Note : 
-> Les sources ajoutés sur un pack de veille ne le seront pas sur votre compte personnel.
+> Les sources ajoutées sur un pack de veille ne le seront pas sur votre compte personnel.
 
 ## Premium
 
@@ -131,19 +132,19 @@ L'envoi des résultats par email, par SMS et par flux RSS est payant.
 
 ## Email Serge
 
-Si vous êtes abonné premium, vous pouvez consulter les résultats des recherches de Serge directement dans votre boite mail.
+Si vous êtes abonné premium, vous pouvez consulter les résultats des recherches de Serge directement dans votre boîte mail.
 
 ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Mail_Num.png)
 1. Liste de vos articles : La liste de vos articles est classée selon vos options de tris.
 2. Titre de l'article : En cliquant sur le titre de l'article, vous accéderez à l'article.
 3. Wiki : Cliquer sur l’icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_Wiki_Mail.png) ajoutera l'article ou le brevet dans votre Wiki. (fonctionnalité non implémentée pour le moment)
 > Note :
-> Vous trouverez dans le footer de l'email différents liens vers nos sites et page Github.
+> Vous trouverez dans le footer de l'email différents liens vers nos sites et notre page Github.
 
 ## Autres notes
 
 * Vous trouverez en pied de chaque page un lien vers un formulaire pour le report de bugs.
-* Vous pouvez ajoutez plusieurs mots-clefs en les les séparant avec des virgules. Exemple : "Numérique, Électronique, Composants".
+* Vous pouvez ajouter plusieurs mots-clefs en les séparant avec des virgules. Exemple : "Numérique, Électronique, Composants".
 * Dans la "Gestion des actualités", vous pouvez sélectionner plusieurs mots clefs, les copier et les coller dans le formulaire d'ajout de mot-clef. Vous remarquerez la présence de virgule séparant les mots clefs. Cela vous permet d'ajouter les mêmes mots-clefs sur plusieurs sources rapidement et sans avoir à réécrire les mots-clefs.
 * Serge effectue des recherches toutes les 2h.
 
@@ -158,7 +159,7 @@ Si vous êtes abonné premium, vous pouvez consulter les résultats des recherch
 * Mis en place du système de recherche sur Facebook
 * Amélioration du système d’extension
 * Ajout d'une documentation pour les développeurs
-* Ajout d'une documentation pour les administrateur système (installation et maintenance de Serge)
+* Ajout d'une documentation pour les administrateurs système (installation et maintenance de Serge)
 * Ajout bouton de suppression pour les packs de veille
 * Ajout d'un système de visualisation des packs de veille
 * Fenêtre d'aide pour lister les mots-clefs spéciaux
@@ -175,6 +176,6 @@ Si vous êtes abonné premium, vous pouvez consulter les résultats des recherch
 * Ajout d'une fonctionnalité de vérification de la viabilité du lien d'un article avant de le récupérer comme résultat
 * Ajout d'un bouton de choix de la langue dans le footer
 * Améliorer le responsive design de Serge
-* Améliorer la mise en forme de la page légal
+* Améliorer la mise en forme de la page légale
 * Mise en place d'un système de news sur Serge (type blog) avec suivi via flux RSS
 * Audit de sécurité
