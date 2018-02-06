@@ -31,14 +31,14 @@ La beta test est gratuite avec toute les options premium sur [vigiserge.eu](http
 Sur la page des résultats, vous consultez les résultats des recherches de Serge.
 
 ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Resultats_Num.png)
-1. Onglets des rubriques : Liens vers les résultats de la recherche sur l'actualité, les articles scientifiques ou les brevets.
-2. Titre : En cliquant sur le titre de l'article, vous accéderez à l'article.
-3. Mot-clef : Mot-clef avec lequel l'article a été sélectionné.
-4. Source : En cliquant sur la source, vous accéderez au flux RSS qui contient l'article associé.
-5. Date : La date de l'article.
-6. Envoyé : L'article a-t-il été envoyé par email ? (uniquement disponible pour les clients premium)
-7. Lu : L'article a-t-il été lu ?
-8. Wiki : Cliquer sur l’icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_Wiki.png) ajoutera l'article ou le brevet dans votre Wiki. (fonctionnalité non implémentée pour le moment)
+1. **Onglets des rubriques** : Liens vers les résultats de la recherche sur l'actualité, les articles scientifiques ou les brevets.
+2. **Titre** : En cliquant sur le titre de l'article, vous accéderez à l'article.
+3. **Mot-clef** : Mot-clef avec lequel l'article a été sélectionné.
+4. **Source** : En cliquant sur la source, vous accéderez au flux RSS qui contient l'article associé.
+5. **Date** : La date de l'article.
+6. **Envoyé** : L'article a-t-il été envoyé par email ? (uniquement disponible pour les clients premium)
+7. **Lu** : L'article a-t-il été lu ?
+8. **Wiki** : Cliquer sur l’icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_Wiki.png) ajoutera l'article ou le brevet dans votre Wiki. (fonctionnalité non implémentée pour le moment)
 
 ## Page des options
 
@@ -47,16 +47,16 @@ Sur cette page, vous pouvez paramétrer Serge, ainsi que les mots-clefs et sourc
 ### Options générales
 
 ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Options_Generales_1_Num.png)
-1. Votre email : Vous pouvez changer votre adresse email en y renseignant la nouvelle adresse et en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_validation.png).
-2. Compte premium : Les informations sur votre compte premium.
-3. Page de résultats : Vous pouvez choisir l'arrière plan de la page de résultats.
-4. Vie privée : Afin de vous informer si vous avez déjà lu un article, nous enregistrons les liens sur lesquels vous avez cliqué, vous pouvez désactiver cette fonction ici même. Vous pouvez supprimer les articles de votre page de résultats. Par contre, il se peut que Serge vous propose à nouveau des articles que vous avez déjà lus.
-5. Packs de veille utilisés : La liste des vos packs de veille. Pour supprimer un pack de veille, sélectionnez-le et cliquez sur l’icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png). (nous reviendrons sur les packs de veille plus tard dans ce guide)
+1. **Votre email** : Vous pouvez changer votre adresse email en y renseignant la nouvelle adresse et en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_validation.png).
+2. **Compte premium** : Les informations sur votre compte premium.
+3. **Page de résultats** : Vous pouvez choisir l'arrière plan de la page de résultats.
+4. **Vie privée** : Afin de vous informer si vous avez déjà lu un article, nous enregistrons les liens sur lesquels vous avez cliqué, vous pouvez désactiver cette fonction ici même. Vous pouvez supprimer les articles de votre page de résultats. Par contre, il se peut que Serge vous propose à nouveau des articles que vous avez déjà lus.
+5. **Packs de veille utilisés** : La liste des vos packs de veille. Pour supprimer un pack de veille, sélectionnez-le et cliquez sur l’icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png). (nous reviendrons sur les packs de veille plus tard dans ce guide)
 
 ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Options_Generales_2_Num.png)
-1. Conditions d'envoi : Vous pouvez, ici, paramétrer les envois d'email pour votre veille.
-2. Triage des liens dans l'email.
-3. Lien des flux RSS : Vous pouvez accéder aux résultats de votre veille grâce aux flux RSS. (uniquement disponible pour les clients premium)
+1. **Conditions d'envoi** : Vous pouvez, ici, paramétrer les envois d'email pour votre veille.
+2. **Triage des liens dans l'email**.
+3. **Lien des flux RSS** : Vous pouvez accéder aux résultats de votre veille grâce aux flux RSS. (uniquement disponible pour les clients premium)
 
 ### Options de la veille
 
@@ -65,10 +65,10 @@ Cette partie présente le paramétrage des sources et mots-clefs que Serge utili
 ### Actu
 
 ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Actu_Num.png)
-1. Ajouter ma propre source : Vous pouvez ajouter n'importe quelle URL de flux RSS ou de site internet. Dans le cas d'un site internet, Serge va rechercher les flux RSS présents sur la page et les ajouter à votre liste de sources.
-2. Ajouter un mot-clef : Vous pouvez appliquer des mots-clefs à une source afin de restreindre les recherches. Une source sans mot-clef ne produira aucun résultat.
-3. Ajout ou création de packs de veille. (nous y reviendrons plus tard dans le guide)
-4. La liste de vos sources et mots-clefs : Chaque source (en orange) est classée par ordre alphabétique (Le titre de la source correspond au titre du flux RSS). Sous chaque source, vous retrouvez vos mots-clefs, eux aussi classés par ordre alphabétique. Vous pouvez désactiver une source ou un mot-clef en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Disable.png) et vous pouvez aussi supprimer une source ou un mot-clef en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png).
+1. **Ajouter ma propre source** : Vous pouvez ajouter n'importe quelle URL de flux RSS ou de site internet. Dans le cas d'un site internet, Serge va rechercher les flux RSS présents sur la page et les ajouter à votre liste de sources.
+2. **Ajouter un mot-clef** : Vous pouvez appliquer des mots-clefs à une source afin de restreindre les recherches. Une source sans mot-clef ne produira aucun résultat.
+3. **Ajout ou création de packs de veille**. (nous y reviendrons plus tard dans le guide)
+4. **La liste de vos sources et mots-clefs** : Chaque source (en orange) est classée par ordre alphabétique (Le titre de la source correspond au titre du flux RSS). Sous chaque source, vous retrouvez vos mots-clefs, eux aussi classés par ordre alphabétique. Vous pouvez désactiver une source ou un mot-clef en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Disable.png) et vous pouvez aussi supprimer une source ou un mot-clef en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png).
 
 > Notes :
 > * Vous pouvez utiliser la balise ":all" pour obtenir tous les articles d'une source. En effet, si vous ne spécifiez aucun mot-clef, Serge ignorera la source.
@@ -83,8 +83,8 @@ Pour la gestion de la veille scientifique, vous n'avez pas besoin d'ajouter de s
 Créez une requête et Serge transmettra votre requête aux différents éditeurs et bibliothèques.
 
 ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Science_Num.png)
-1. Création de votre requête : Recherchez un mot-clef dans un champ précis d'un article scientifique ou dans tout l'article. Recherchez un autre mot-clef et liez vos recherches avec les opérateurs logiques AND, OR et NOT. Organisez votre requête en ajoutant des parenthèses. Pour ajouter une nouvelle ligne et étendre votre requête (et ainsi, augmenter le nombre de champs disponibles), cliquez sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_retour_chariot.png).
-2. Liste de vos requêtes : Activez ou désactivez votre requête en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Disable.png). Supprimez votre requête en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png). Pour éditer une requête, cliquez sur la requête que vous souhaitez éditer et cette dernière apparaîtra dans les formulaires de création d'une requête.
+1. **Création de votre requête** : Recherchez un mot-clef dans un champ précis d'un article scientifique ou dans tout l'article. Recherchez un autre mot-clef et liez vos recherches avec les opérateurs logiques AND, OR et NOT. Organisez votre requête en ajoutant des parenthèses. Pour ajouter une nouvelle ligne et étendre votre requête (et ainsi, augmenter le nombre de champs disponibles), cliquez sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_retour_chariot.png).
+2. **Liste de vos requêtes** : Activez ou désactivez votre requête en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Disable.png). Supprimez votre requête en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png). Pour éditer une requête, cliquez sur la requête que vous souhaitez éditer et cette dernière apparaîtra dans les formulaires de création d'une requête.
 
 Vous trouverez la liste des bases de données d'articles scientifiques utilisées par Serge, sur cette [page](https://github.com/ABHC/SERGE/wiki/Liste-des-sources).
 
@@ -105,24 +105,25 @@ C'est une très bonne idée de commencer à utiliser Serge en ajoutant un pack d
 ### Ajout d'un pack de veille
 
 ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Ajout_Pack_Num.png)
-1. Ajout du pack de veille : En cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_Ajout_WatchPack.png), le pack de veille sera ajouté à votre liste.
-2. Nom : Le nom du pack de veille.
-3. Auteur : L'auteur du pack de veille.
-4. Catégorie : La catégorie du pack de veille.
-5. Date : La date de création du pack de veille.
-6. All languages : Filtre de langue. En cliquant sur "All languages", un menu déroulant apparaîtra vous permettant de filtrer les packs de veille par la langue.
-7. Note : Chaque pack de veille possède une note en "Étoile". En cliquant sur l'icône ★ vous ajoutez une "Étoile" à la note du pack de veille. En cliquant à nouveau vous enlevez cette "Étoile" du pack de veille.
+1. **Ajout du pack de veille** : En cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_Ajout_WatchPack.png), le pack de veille sera ajouté à votre liste.
+2. **Nom** : Le nom du pack de veille.
+3. **Auteur** : L'auteur du pack de veille.
+4. **Catégorie** : La catégorie du pack de veille.
+5. **Date** : La date de création du pack de veille.
+6. **All languages** : Filtre de langue. En cliquant sur "All languages", un menu déroulant apparaîtra vous permettant de filtrer les packs de veille par la langue.
+7. **Note** : Chaque pack de veille possède une note en "Étoile". En cliquant sur l'icône ★ vous ajoutez une "Étoile" à la note du pack de veille. En cliquant à nouveau vous enlevez cette "Étoile" du pack de veille.
 
 ### Création/Édition d'un pack de veille
 
 ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Creation_Pack_Num.png)
-1. Nouveau pack de veille : Via ce menu déroulant, vous pouvez choisir de créer un nouveau pack de veille ou d'éditer un pack de veille que vous avez déjà créé. En édition, le nom apparaît dans le formulaire afin que vous puissiez l'éditer à votre guise.
-2. Langue et catégorie : Renseignez la langue dominante de votre pack de veille et donnez une catégorie à votre pack de veille.
-3. Description : Donnez une description à votre pack de veille. Votre description doit avoir un minimum de 50 caractères.
+1. **Nouveau pack de veille** : Via ce menu déroulant, vous pouvez choisir de créer un nouveau pack de veille ou d'éditer un pack de veille que vous avez déjà créé. En édition, le nom apparaît dans le formulaire afin que vous puissiez l'éditer à votre guise.
+2. **Langue et catégorie** : Renseignez la langue dominante de votre pack de veille et donnez une catégorie à votre pack de veille.
+3. **Description** : Donnez une description à votre pack de veille. Votre description doit avoir un minimum de 50 caractères.
 
 Une fois que vous avez rempli les différents formulaires (ou édité le pack déjà existant) vous pouvez cliquer sur "Créer le pack de veille" (ou "Sauvegarder le pack de veille").
 Maintenant que vous avez créé le pack de veille, les sections "Gestion des actualités", "Gestion de la veille scientifique" et "Gestion de la veille de brevet" apparaissent et vous pouvez ajouter des sources, mots-clefs et des requêtes comme précédemment.
 > Note : 
+>
 > Les sources ajoutées sur un pack de veille ne le seront pas sur votre compte personnel.
 
 ## Premium
@@ -135,10 +136,11 @@ L'envoi des résultats par email, par SMS et par flux RSS est payant.
 Si vous êtes abonné premium, vous pouvez consulter les résultats des recherches de Serge directement dans votre boîte mail.
 
 ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Mail_Num.png)
-1. Liste de vos articles : La liste de vos articles est classée selon vos options de tris.
-2. Titre de l'article : En cliquant sur le titre de l'article, vous accéderez à l'article.
-3. Wiki : Cliquer sur l’icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_Wiki_Mail.png) ajoutera l'article ou le brevet dans votre Wiki. (fonctionnalité non implémentée pour le moment)
-> Note :
+1. **Liste de vos articles** : La liste de vos articles est classée selon vos options de tris.
+2. **Titre de l'article** : En cliquant sur le titre de l'article, vous accéderez à l'article.
+3. **Wiki** : Cliquer sur l’icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_Wiki_Mail.png) ajoutera l'article ou le brevet dans votre Wiki. (fonctionnalité non implémentée pour le moment)
+> Note :　
+>
 > Vous trouverez dans le footer de l'email différents liens vers nos sites et notre page Github.
 
 ## Autres notes
