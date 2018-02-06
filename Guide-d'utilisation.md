@@ -60,7 +60,7 @@ Sur cette page, vous pouvez paramétrer Serge, ainsi que les mots-clefs et sourc
 
 ### Options de la veille
 
-Cette partie présente le paramétrage des sources et mots-clefs que Serge utilisera afin de sélectionner les actualités, articles scientifiques, et brevets qui sont susceptibles de vous intéresser.
+Cette partie présente le paramétrage des sources et mots-clefs que Serge utilisera afin de sélectionner les actualités, articles scientifiques et brevets qui sont susceptibles de vous intéresser.
 
 ### Actu
 
