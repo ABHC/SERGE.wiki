@@ -24,7 +24,7 @@ Il permet de récupérer au quotidien des informations importantes dans les méd
 Il est hautement paramétrable pour permettre le suivi d’un nombre important de médias avec des mots-clefs qui leur sont associés et ainsi gagner du temps sur votre veille.
 Les résultats peuvent être communiqués sur une page web, sous forme d'email, de flux RSS ou encore de SMS.
 
-La beta test est gratuite sur [vigiserge.eu](https://vigiserge.eu/).
+La beta test est gratuite avec toute les options premium sur [vigiserge.eu](https://vigiserge.eu/).
 
 ## Page des résultats
 
