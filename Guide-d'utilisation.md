@@ -148,6 +148,7 @@ Si vous êtes abonné premium, vous pouvez consulter les résultats des recherch
 * Vous trouverez en pied de chaque page un lien vers un formulaire pour le report de bugs ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/bug_icon.png).
 * Vous pouvez ajouter plusieurs mots-clefs en les séparant avec des virgules. Exemple : "Numérique, Électronique, Composants".
 * Dans la "Gestion des actualités", vous pouvez sélectionner plusieurs mots clefs, les copier et les coller dans le formulaire d'ajout de mot-clef. Vous remarquerez la présence de virgule séparant les mots clefs. Cela vous permet d'ajouter les mêmes mots-clefs sur plusieurs sources rapidement et sans avoir à réécrire les mots-clefs.
+* En ajoutant une source avec l'URL d'un site internet, Serge va analyser le site pour trouver des flux RSS. À ce moment, il se peut que les sources ne soient pas ajoutées directement dans votre liste. En effet, sur certains sites la recherche peut durer jusqu'à une minute. De ce fait, lors d'un ajout, la page des options est directement actualisée mais des sources peuvent apparaître plus tard.
 * Serge effectue des recherches toutes les 2h.
 
 ## Fonctionnalités à venir
