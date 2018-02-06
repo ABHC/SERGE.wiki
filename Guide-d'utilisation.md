@@ -86,7 +86,7 @@ Créez une requête et Serge transmettra votre requête aux différents éditeur
 1. Création de votre requête : Recherchez un mot-clef dans un champ précis d'un article scientifique ou dans tout l'article. Recherchez un autre mot-clef et liez vos recherches avec les opérateurs logiques AND, OR et NOT. Organisez votre requête en ajoutant des parenthèses. Pour ajouter une nouvelle ligne et étendre votre requête (et ainsi, augmenter le nombre de champs disponibles), cliquez sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_retour_chariot.png).
 2. Liste de vos requêtes : Activez ou désactivez votre requête en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Disable.png). Supprimez votre requête en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png). Pour éditer une requête, cliquez sur la requête que vous souhaitez éditer et cette dernière apparaîtra dans les formulaires de création d'une requête.
 
-Vous trouverez la liste des bases de données d'articles scientifiques utilisées par Serge, sur cette page. [Lien à ajouter]
+Vous trouverez la liste des bases de données d'articles scientifiques utilisées par Serge, sur cette [page](https://github.com/ABHC/SERGE/wiki/Liste-des-sources).
 
 ### Brevet
 
