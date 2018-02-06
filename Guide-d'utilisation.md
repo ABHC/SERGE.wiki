@@ -1,5 +1,7 @@
 # Réaliser votre veille technologique avec Serge
 
+[TOC]
+
 ## Introduction
 
 Serge (Serge Explore, Recherche et Génère des Email) est un outil libre pour effectuer une veille technologique et d’image de marque.
