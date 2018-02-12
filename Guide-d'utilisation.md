@@ -152,6 +152,7 @@ Si vous êtes abonné premium, vous pouvez consulter les résultats des recherch
 * Serge effectue des recherches toutes les 2h.
 
 ## Fonctionnalités à venir
+* Suivi des agendas 
 * Support des Regex pour les recherches
 * Ajout d'un WIKI
 * Envoi de SMS
