@@ -159,8 +159,8 @@ Si vous êtes abonné premium, vous pouvez consulter les résultats des recherch
 * Traduire Serge en Allemand, Espagnol et Chinois
 * Traduire le guide en Anglais
 * Ajout des statistiques sur la page "Options", afin d'optimiser le paramétrage de la veille
-* Mis en place du système de recherche sur Twitter
-* Mis en place du système de recherche sur Facebook
+* Mise en place du système de recherche sur Twitter
+* Mise en place du système de recherche sur Facebook
 * Amélioration du système d’extension
 * Ajout d'une documentation pour les développeurs
 * Ajout d'une documentation pour les administrateurs système (installation et maintenance de Serge)
