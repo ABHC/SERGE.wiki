@@ -177,7 +177,6 @@ Si vous êtes abonné premium, vous pouvez consulter les résultats des recherch
 * Ajout d'une fonctionnalité d'édition des requêtes science et brevet dans les packs de veille
 * Ajout d'un système de pack de veille privé pour les utilisateurs premium
 * Ajout d'un système de fork des packs de veille
-* Ajout d'une fonctionnalité de vérification de la viabilité du lien d'un article avant de le récupérer comme résultat
 * Ajout d'un bouton de choix de la langue dans le footer
 * Améliorer le responsive design de Serge
 * Améliorer la mise en forme de la page légale
