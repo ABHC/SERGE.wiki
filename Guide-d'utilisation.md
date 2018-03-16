@@ -64,11 +64,10 @@ Cette partie présente le paramétrage des sources et mots-clefs que Serge utili
 
 ### Actu
 
-![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Actu_Num.png)
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_actu_num.png)
 1. **Ajouter ma propre source** : Vous pouvez ajouter n'importe quelle URL de flux RSS ou de site internet. Dans le cas d'un site internet, Serge va rechercher les flux RSS présents sur la page et les ajouter à votre liste de sources.
 2. **Ajouter un mot-clef** : Vous pouvez appliquer des mots-clefs à une source afin de restreindre les recherches. Une source sans mot-clef ne produira aucun résultat.
-3. **Ajout ou création de packs de veille**. (nous y reviendrons plus tard dans le guide)
-4. **La liste de vos sources et mots-clefs** : Chaque source (en orange) est classée par ordre alphabétique (Le titre de la source correspond au titre du flux RSS). Sous chaque source, vous retrouvez vos mots-clefs, eux aussi classés par ordre alphabétique. Vous pouvez désactiver une source ou un mot-clef en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Disable.png) et vous pouvez aussi supprimer une source ou un mot-clef en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png).
+3. **La liste de vos sources et mots-clefs** : Chaque source (en orange) est classée par ordre alphabétique (Le titre de la source correspond au titre du flux RSS). Sous chaque source, vous retrouvez vos mots-clefs, eux aussi classés par ordre alphabétique. Vous pouvez désactiver une source ou un mot-clef en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Disable.png) et vous pouvez aussi supprimer une source ou un mot-clef en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png).
 
 > Notes :
 > * Vous pouvez utiliser la balise ":all" pour obtenir tous les articles d'une source. En effet, si vous ne spécifiez aucun mot-clef, Serge ignorera la source.
