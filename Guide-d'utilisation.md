@@ -2,9 +2,9 @@
 
 - [Introduction](#introduction)
 - [Page des résultats](#page-des-résultats)
-- [Page des options](#page-des-options)
-  - [Options générales](#options-générales)
-  - [Options de la veille](#options-de-la-veille)
+- [Paramétrage](#page-des-options)
+  - [Paramètres généraux](#options-générales)
+  - [Paramètres de la veille](#options-de-la-veille)
     - [Actu](#actu)
     - [Scientifique](#scientifique)
     - [Brevet](#brevet)
@@ -40,7 +40,9 @@ Sur la page des résultats, vous consultez les résultats des recherches de Serg
 7. **Lu** : L'article a-t-il été lu ?
 8. **Wiki** : Cliquer sur l’icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_Wiki.png) ajoutera l'article ou le brevet dans votre Wiki. (fonctionnalité non implémentée pour le moment)
 
-## Page des options
+## Paramétrage
+
+### Paramètres généraux
 
 Sur cette page, vous pouvez paramétrer Serge, ainsi que les mots-clefs et sources que Serge utilise pour effectuer ses recherches.
 
@@ -93,7 +95,7 @@ Vous avez ici les liens vers la création ou l'ajout de packs de veille,
 vous avez aussi la liste des packs de veille que utilisez en ce moment et que vous pouvez supprimer à tout moment.
 Nous reviendrons plus tard sur les packs de veille dans ce guide.
 
-### Options de la veille
+### Paramètres de la veille
 
 Cette partie présente le paramétrage des sources et mots-clefs que Serge utilisera afin de sélectionner les actualités, articles scientifiques et brevets qui sont susceptibles de vous intéresser.
 
