@@ -44,19 +44,54 @@ Sur la page des résultats, vous consultez les résultats des recherches de Serg
 
 Sur cette page, vous pouvez paramétrer Serge, ainsi que les mots-clefs et sources que Serge utilise pour effectuer ses recherches.
 
-### Options générales
+### Informations du compte
 
-![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Options_Generales_1_Num.png)
-1. **Votre email** : Vous pouvez changer votre adresse email en y renseignant la nouvelle adresse et en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_validation.png).
-2. **Compte premium** : Les informations sur votre compte premium.
-3. **Page de résultats** : Vous pouvez choisir l'arrière plan de la page de résultats.
-4. **Vie privée** : Afin de vous informer si vous avez déjà lu un article, nous enregistrons les liens sur lesquels vous avez cliqué, vous pouvez désactiver cette fonction ici même. Vous pouvez supprimer les articles de votre page de résultats. Par contre, il se peut que Serge vous propose à nouveau des articles que vous avez déjà lus.
-5. **Packs de veille utilisés** : La liste des vos packs de veille. Pour supprimer un pack de veille, sélectionnez-le et cliquez sur l’icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png). (nous reviendrons sur les packs de veille plus tard dans ce guide)
-
-![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Options_Generales_2_Num.png)
-1. **Conditions d'envoi** : Vous pouvez, ici, paramétrer les envois d'email pour votre veille.
-2. **Triage des liens dans l'email**.
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_infos_num.png)
+1. **Présentation du Premium** : En cliquant sur "Présentation du Premium", des diapositives s'afficheront pour vous informer des avantages du premium.
+2. **Guide d'utilisateur** : En cliquant sur "Guide d'utilisateur", vous arriverez sur ce guide.
 3. **Lien des flux RSS** : Vous pouvez accéder aux résultats de votre veille grâce aux flux RSS. (uniquement disponible pour les clients premium)
+
+### Informations du Premium
+
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_premium.png)
+Ici, vous avez les informations concernant votre compte premium
+* La date d'expiration de votre abonnement.
+* Le nombre de SMS restant.
+* Les historiques de paiement pour votre abonnement ainsi que pour vos achats de SMS.
+Vous pouvez aussi accéder aux pages pour étendre votre abonnement premium et acheter plus de SMS.
+
+### Réglages
+
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_reglages_num.png)
+1. **Changer votre phrase de passe** : Pour changer votre mot de passe, vous serez inviter à renseigner votre adresse email. Vous recevrez ensuite un lien dans votre boite mail qui vous mènera au formulaire pour changer votre mot de passe.
+2. **Changer votre langue** : Vous pouvez changer la langue de l'interface.
+3. **Changer votre arrère-plan** : Vous pouvez choisir l'arrière plan de la page de résultats.
+4. **Supprimer mon compte** : En cliquant sur "Supprimer mon compte", il vous sera demandé de confirmer la suppression du compte. Vous aurez, alors, 48 pour annuler la suppression du compte en envoyant un mail à support@cairn-devices.eu.
+5. **Les menus déroulants** : Plus de paramètres sont contenus dans ces menus déroulants. Leur description dans la suite de ce guide.
+
+### Réglages - Email
+
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_reglages_email_num.png)
+1. **Votre email** : Vous pouvez changer votre adresse email en y renseignant la nouvelle adresse et en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_validation.png).
+2. **Conditions d'envoi** : Vous pouvez, ici, paramétrer les envois d'email pour votre veille.
+3. **Communication des résultats** : Activez ici l'envoie de votre veille par email.
+4. **Triage des liens dans l'email**.
+
+
+### Réglages - SMS et Vie privée
+
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_reglages_sms_vie_privee_num.png)
+1. **Votre numéro de téléphone** : Vous pouvez donner votre numéro de téléphone en y renseignant le numéro de téléphone et en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_validation.png).
+2. **Communication des résultats** : Activez ici l'envoie de votre veille par SMS.
+3. **Suivi de lecture** : Afin de vous informer si vous avez déjà lu un article, nous enregistrons les liens sur lesquels vous avez cliqué, vous pouvez désactiver cette fonction ici même.
+4. **Supprimer l'historique** : Vous pouvez supprimer les articles de votre page de résultats. Par contre, il se peut que Serge vous propose à nouveau des articles que vous avez déjà lus.
+
+### Gestion des packs de veille
+
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_pack_veille_num.png)
+Vous avez ici les liens vers la création ou l'ajout de packs de veille, 
+vous avez aussi la liste des packs de veille que utilisez en ce moment et que vous pouvez supprimer à tout moment.
+Nous reviendrons plus tard sur les packs de veille dans ce guide.
 
 ### Options de la veille
 
