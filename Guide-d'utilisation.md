@@ -2,9 +2,9 @@
 
 - [Introduction](#introduction)
 - [Page des résultats](#page-des-résultats)
-- [Paramétrage](#page-des-options)
-  - [Paramètres généraux](#options-générales)
-  - [Paramètres de la veille](#options-de-la-veille)
+- [Paramétrage](#paramétrage)
+  - [Paramètres généraux](#paramètres-généraux)
+  - [Paramètres de la veille](#paramètres-de-la-veille)
     - [Actu](#actu)
     - [Scientifique](#scientifique)
     - [Brevet](#brevet)
