@@ -71,7 +71,7 @@ Vous pouvez aussi accéder aux pages pour étendre votre abonnement premium et a
 4. **Supprimer mon compte** : En cliquant sur "Supprimer mon compte", il vous sera demandé de confirmer la suppression du compte. Vous aurez, alors, 48 heures pour annuler la suppression du compte en envoyant un mail à support@cairn-devices.eu.
 5. **Les menus déroulants** : Plus de paramètres sont contenus dans ces menus déroulants. Leur description dans la suite de ce guide.
 
-### Paramétrage - Email
+### Paramétrage Email
 
 ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_reglages_email_num.png)
 1. **Votre email** : Vous pouvez changer votre adresse email en y renseignant la nouvelle adresse et en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_validation.png).
@@ -80,7 +80,7 @@ Vous pouvez aussi accéder aux pages pour étendre votre abonnement premium et a
 4. **Triage des liens dans l'email**.
 
 
-### Paramétrage - SMS et Vie privée
+### Paramétrage SMS et Vie privée
 
 ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_reglages_sms_vie_privee_num.png)
 1. **Votre numéro de téléphone** : Vous pouvez ajouter votre numéro de téléphone en renseignant le formulaire et en cliquant sur l'icône ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_validation.png).
