@@ -42,9 +42,9 @@ Sur la page des résultats, vous consultez les résultats des recherches de Serg
 
 ## Paramétrage
 
-### Paramètres généraux
-
 Sur cette page, vous pouvez paramétrer Serge, ainsi que les mots-clefs et sources que Serge utilise pour effectuer ses recherches.
+
+### Paramètres généraux
 
 ### Informations du compte
 
