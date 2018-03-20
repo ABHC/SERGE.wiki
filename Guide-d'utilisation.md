@@ -50,7 +50,7 @@ Sur cette page, vous pouvez paramétrer Serge, ainsi que les mots-clefs et sourc
 
 ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_infos_num.png)
 1. **Présentation du Premium** : En cliquant sur "Présentation du Premium", des diapositives apparaîtront pour vous informer des avantages du premium.
-2. **Guide d'utilisateur** : En cliquant sur "Guide d'utilisateur", vous arriverez sur ce guide.
+2. **Guide d'utilisateur** : En cliquant sur "Guide utilisateur", vous arriverez sur ce guide.
 3. **Lien des flux RSS** : Vous pouvez accéder aux résultats de votre veille grâce aux flux RSS. (uniquement disponible pour les clients premium)
 
 ### Informations du Premium
