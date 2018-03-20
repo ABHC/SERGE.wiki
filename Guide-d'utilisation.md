@@ -5,7 +5,7 @@
 - [Paramétrage](#paramétrage)
   - [Paramètres généraux](#paramètres-généraux)
   - [Paramètres de la veille](#paramètres-de-la-veille)
-    - [Actu](#actu)
+    - [Actualités](#actualités)
     - [Scientifique](#scientifique)
     - [Brevet](#brevet)
 - [Description des "packs de veille"](#description-des-packs-de-veille)
@@ -99,7 +99,7 @@ Nous reviendrons plus tard sur les packs de veille dans ce guide.
 
 Cette partie présente le paramétrage des sources et mots-clefs que Serge utilisera afin de sélectionner les actualités, articles scientifiques et brevets qui sont susceptibles de vous intéresser.
 
-### Actu
+### Actualités
 
 ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_actu_num.png)
 1. **Ajouter ma propre source** : Vous pouvez ajouter n'importe quelle URL de flux RSS ou de site internet. Dans le cas d'un site internet, Serge va rechercher les flux RSS présents sur la page et les ajouter à votre liste de sources.
