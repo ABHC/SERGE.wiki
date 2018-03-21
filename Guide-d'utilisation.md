@@ -187,12 +187,11 @@ Si vous êtes abonné premium, vous pouvez consulter les résultats des recherch
 * Serge effectue des recherches toutes les 2h.
 
 ## Fonctionnalités à venir
-* Suivi des agendas 
+* Suivi des agendas
+* Suivi des marques
 * Support des Regex pour les recherches
 * Ajout d'un WIKI
-* Envoi de SMS
 * Traduire Serge en Allemand, Espagnol et Chinois
-* Traduire le guide en Anglais
 * Ajout des statistiques sur la page "Paramétrage", afin d'optimiser le paramétrage de la veille
 * Mise en place du système de recherche sur Twitter
 * Mise en place du système de recherche sur Facebook
@@ -212,7 +211,6 @@ Si vous êtes abonné premium, vous pouvez consulter les résultats des recherch
 * Ajout d'une fonctionnalité d'édition des requêtes science et brevet dans les packs de veille
 * Ajout d'un système de pack de veille privé pour les utilisateurs premium
 * Ajout d'un système de fork des packs de veille
-* Ajout d'un bouton de choix de la langue dans le footer
 * Améliorer le responsive design de Serge
 * Améliorer la mise en forme de la page légale
 * Mise en place d'un système de news sur Serge (type blog) avec suivi via flux RSS
