@@ -30,7 +30,7 @@ The beta test is free with all premium options on [vigiserge.eu](https://vigiser
 
 On the results page, you will see Serge's search results.
 
-![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Resultats_Num.png)
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/English_ver/Serge_watch_result_num.png)
 1. **Section tabs** : Links to research results on news, scientific articles or patents.
 2. **Title** : Clicking on the title of the article will take you to the article.
 3. **Keyword** : Keyword with which the article was selected.
@@ -48,14 +48,14 @@ On this page, you can configure Serge, as well as the keywords and sources that 
 
 ### Account information
 
-![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_infos_num.png)
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/English_ver/Serge_account_information_num.png)
 1. **Premium presentation** : By clicking on "Premium presentation", slides will appear to inform you about the advantages of the premium.
 2. **User guide** : Clicking on "User Guide" will take you to this guide.
 3. **RSS links** : You can access the results of your watch thanks to RSS feeds. (only available for premium customers)
 
 ### Premium Information
 
-![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_premium.png)
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/English_ver/Serge_premium_information.png)
 Here, you have information about your premium account
 * The expiration date of your subscription.
 * The number of SMS messages remaining.
@@ -64,7 +64,7 @@ You can also access the pages to extend your premium subscription and buy more S
 
 ### Settings
 
-![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_reglages_num.png)
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/English_ver/Serge_settings_num.png)
 1. **Change your passphrase** : To change your passphrase, you will be asked to enter your email address. You will then receive a link in your mailbox that will take you to the form to change your password.
 2. **Change your language** : You can change the interface language.
 3. **Change your background** : You can choose the background of the results page.
@@ -73,7 +73,7 @@ You can also access the pages to extend your premium subscription and buy more S
 
 ### Mail configuration
 
-![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_reglages_email_num.png)
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/English_ver/Serge_settings_email_num.png)
 1. **Your email** : You can change your email address by entering the new address and clicking on the icon ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_validation.png).
 2. **Sending condition** : You can, here, set up the email sending for your watch.
 3. **Communication of results** : Activate here the sending of your watch by email.
@@ -81,7 +81,7 @@ You can also access the pages to extend your premium subscription and buy more S
 
 ### SMS and Privacy configuration
 
-![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_reglages_sms_vie_privee_num.png)
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/English_ver/Serge_settings_sms_privacy_num.png)
 1. **Your phone number** : You can add your phone number by filling in the form and clicking on the icon ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_validation.png).
 2. **Communication of results** : Activate, here, the sending of your watch by SMS.
 3. **Read monitoring** : In order to inform you if you have already read an article, we save the links you clicked, you can disable this feature right here.
@@ -89,7 +89,7 @@ You can also access the pages to extend your premium subscription and buy more S
 
 ### Watchpacks management
 
-![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_parametrage_pack_veille_num.png)
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/English_ver/Serge_watchpack_management_num.png)
 You have, here, the links towards the creation or the addition of Watchpack. You also have a list of the Watchpacks you are currently using, which you can delete at any time.
 We'll come back to the Watchpacks in this guide later.
 
@@ -99,7 +99,7 @@ This part presents the settings of the sources and keywords that Serge will use 
 
 ### News
 
-![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Actu_Num.png)
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/English_ver/Serge_news_management_num.png)
 1. **Add my own source** : You can add any RSS feed or website URL. In the case of a website, Serge will search the RSS feeds on the page and add them to your list of sources.
 2. **Add a keyword** : You can apply keywords to a source to restrict searches. A source without a keyword will not produce any results.
 3. **The list of your sources and keywords** : Each source (in orange) is sorted alphabetically (The source title corresponds to the RSS feed title). Under each source, you will find your keywords, also sorted alphabetically. You can disable a source or a keyword by clicking on the icon ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Disable.png) and you can also delete a source or a keyword by clicking on the icon ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png).
@@ -116,7 +116,7 @@ This part presents the settings of the sources and keywords that Serge will use 
 For the management of the scientific watch, you do not need to add sources, because we have already selected several libraries and publishers.
 Create a query and Serge will forward your query to the various publishers and libraries.
 
-![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Science_Num.png)
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/English_ver/Serge_scientific_management_num.png)
 1. **Creating your query** : Search for a keyword in a specific field of a scientific article or throughout the article. Search for another keyword and link your searches with the logical operators AND, OR and NOT. Organize your query by adding parentheses. To add a new line and expand your query (and thus increase the number of fields available), click the icon ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_retour_chariot.png).
 2. **List of your queries** : Activate or deactivate your query by clicking on the icon ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Disable.png). Delete your query by clicking on the icon ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/TrashRed.png). To edit a query, click on the query you want to edit and it will appear in the query creation forms.
 
@@ -124,8 +124,7 @@ You will find the list of scientific article databases used by Serge, on this [p
 
 ### Patents
 
-![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Brevet.png)
-
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/English_ver/Serge_patent_management.png)
 In the same spirit as the search for scientific articles, Serge uses the services of WIPO (World Intellectual Property Organization) to find answers to your queries.
 As in scientific article searches, you can search for a keyword in a specific part of a patent, add as many keywords as you wish and link your searches with the logical AND and OR operators by clicking on the operator.
 This section works in the same way as the section on searching for scientific articles.
@@ -138,7 +137,7 @@ It's a very good idea to start using Serge by adding a watchpack that interests 
 
 ### Add a watchpack
 
-![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Ajout_Pack_Num.png)
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/English_ver/Serge_add_watchpack_num.png)
 1. **Adding a watchpack** : By clicking on the icon ![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/ic%C3%B4ne/Doc_Ajout_WatchPack.png), the watchpack will be added to your list.
 2. **Name** : The name of the watchpack.
 3. **Author** : The author of the watchpack.
@@ -149,7 +148,7 @@ It's a very good idea to start using Serge by adding a watchpack that interests 
 
 ### Create/Edit a watchpack
 
-![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/Serge_Creation_Pack_Num.png)
+![](https://raw.githubusercontent.com/ABHC/SERGE/master/doc/Screenshot_Serge/English_ver/Serge_create_watchpack_num.png)
 1. **New watch Pack** : Via this drop-down menu, you can choose to create a newwatch pack or edit a watchpack that you have already created. In editing, the name appears in the form so that you can edit it as you wish.
 2. **Language and category** : Enter the dominant language of your watchpackage and give a category to your watchpackage.
 3. **Description** : Give a description to your watch pack. Your description must have a minimum of 50 characters.
