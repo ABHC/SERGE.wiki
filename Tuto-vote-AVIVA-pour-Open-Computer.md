@@ -1,0 +1,2 @@
+**Étape 1 :** cliquez sur le lien : [https://lafabrique-france.aviva.com/voting/projet/vue/30-907](https://lafabrique-france.aviva.com/voting/projet/vue/30-907)
+![](https://github.com/ABHC/SERGE/raw/386e1c53ef68722f127bb51eadc2ebb571730cb6/doc/Image_Aviva_inscription/TutoVwikipng.png)
