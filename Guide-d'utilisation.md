@@ -202,7 +202,7 @@ Si vous êtes abonné premium, vous pouvez consulter les résultats des recherch
 * Ajout d'un système de visualisation des packs de veille
 * Fenêtre d'aide pour lister les mots-clefs spéciaux
 * Ajout d'une fonctionnalité pour avoir un arrière plan aléatoire
-* Ajout de nouvelles sources pour les articles scientifiques
+* Ajout de nouvelles sources pour les articles scientifiques (IEEE, Biorxiv, Elsevier, Springer, etc ...)
 * Ajout d'un système de gestion du statut légal des brevets
 * Nettoyage du code
 * Ajout d'un bouton pour sélectionner tous les résultats d'une page afin de les supprimer
