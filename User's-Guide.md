@@ -200,7 +200,7 @@ If you are a premium subscriber, you can consult Serge's search results directly
 * Add a system for viewing watchpacks
 * Help window to list special keywords
 * Add a feature to have a random background
-* Add new sources for scientific articles
+* Add new sources for scientific articles (IEEE, Biorxiv, Elsevier, Springer, etc ...)
 * Add a system for managing the legal status of patents
 * Cleaning the code
 * Add a button to select all the results of a page in order to delete them
