@@ -200,7 +200,6 @@ Si vous êtes abonné premium, vous pouvez consulter les résultats des recherch
 * Ajout d'une documentation pour les administrateurs système (installation et maintenance de Serge)
 * Ajout bouton de suppression pour les packs de veille
 * Ajout d'un système de visualisation des packs de veille
-* Fenêtre d'aide pour lister les mots-clefs spéciaux
 * Ajout d'une fonctionnalité pour avoir un arrière plan aléatoire
 * Ajout de nouvelles sources pour les articles scientifiques (IEEE, Biorxiv, Elsevier, Springer, etc ...)
 * Ajout d'un système de gestion du statut légal des brevets
