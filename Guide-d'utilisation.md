@@ -196,6 +196,7 @@ Si vous êtes abonné premium, vous pouvez consulter les résultats des recherch
 * Mise en place du système de recherche sur Twitter
 * Mise en place du système de recherche sur Facebook
 * Amélioration du système d’extension
+* Extension PoC, de surveillance de la disponibilité des noms de domaine
 * Ajout d'une documentation pour les développeurs
 * Ajout d'une documentation pour les administrateurs système (installation et maintenance de Serge)
 * Ajout bouton de suppression pour les packs de veille
